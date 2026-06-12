@@ -31,15 +31,15 @@ export const services = [
     icon: "🎓",
     title: "Student Visa",
     description:
-      "We process student visas for top study destinations including Canada, UK, Australia, Germany, and New Zealand. End-to-end assistance from university selection to visa approval.",
-    countries: ["Canada", "UK", "Australia", "Germany", "New Zealand"],
+      "We process student visas for top study destinations including UK, Australia, Lithuania, and Latvia. End-to-end assistance from university selection to visa approval.",
+    countries: ["UK", "Australia", "Lithuania", "Latvia"],
   },
   {
     icon: "💼",
     title: "Work Visa",
     description:
-      "Looking for a job abroad? We help skilled professionals get work visas for countries like Canada, UAE, Germany, and Singapore with high success rates.",
-    countries: ["Canada", "UAE", "Germany", "Singapore", "Australia"],
+      "Looking for a job abroad? We help skilled professionals get work visas for all our 15 destination countries with high success rates.",
+    countries: ["Australia", "UK", "Germany", "UAE", "Malaysia", "Singapore", "Lithuania", "Latvia", "Bulgaria", "Romania", "Slovakia", "Albania", "Greece", "Croatia", "Cyprus"],
   },
   {
     icon: "🌐",
@@ -67,6 +67,13 @@ export const services = [
     title: "IELTS Guidance",
     description:
       "We guide you to the best IELTS coaching centres and help you understand the score requirements for your chosen university or job.",
+    countries: [],
+  },
+  {
+    icon: "🔄",
+    title: "Country to Country Transfer",
+    description:
+      "Already abroad and want to study or work in another country? We specialize in TRC (Transfer) processing, helping you smoothly transition from one country to another without hassle.",
     countries: [],
   },
 ];
@@ -153,12 +160,19 @@ export const faqs = [
 ];
 
 export const countries = [
-  { name: "Canada",      flag: "🇨🇦", type: "Study & Work" },
   { name: "Australia",   flag: "🇦🇺", type: "Study & Work" },
   { name: "UK",          flag: "🇬🇧", type: "Study & Work" },
   { name: "Germany",     flag: "🇩🇪", type: "Study & Work" },
   { name: "UAE",         flag: "🇦🇪", type: "Work" },
-  { name: "New Zealand", flag: "🇳🇿", type: "Study" },
+  { name: "Malaysia",    flag: "🇲🇾", type: "Study" },
   { name: "Singapore",   flag: "🇸🇬", type: "Work" },
-  { name: "USA",         flag: "🇺🇸", type: "Study" },
+  { name: "Lithuania",   flag: "🇱🇹", type: "Study & Work" },
+  { name: "Latvia",      flag: "🇱🇻", type: "Study & Work" },
+  { name: "Bulgaria",    flag: "🇧🇬", type: "Study & Work" },
+  { name: "Romania",     flag: "🇷🇴", type: "Study & Work" },
+  { name: "Slovakia",    flag: "🇸🇰", type: "Study & Work" },
+  { name: "Albania",     flag: "🇦🇱", type: "Study" },
+  { name: "Greece",      flag: "🇬🇷", type: "Study & Work" },
+  { name: "Croatia",     flag: "🇭🇷", type: "Study & Work" },
+  { name: "Cyprus",      flag: "🇨🇾", type: "Study" },
 ];
